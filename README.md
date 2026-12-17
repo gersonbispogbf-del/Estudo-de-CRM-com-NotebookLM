@@ -84,3 +84,4 @@ crm-segundo-cerebro/
 
 ## 🔄 Log de Progresso
 * `2026-12-13` — Criação do `README.md` e estruturação dos 5 módulos (15 tópicos).
+* `2026-12-17` — Criação do `01 Teoria-Fundamentos.md`

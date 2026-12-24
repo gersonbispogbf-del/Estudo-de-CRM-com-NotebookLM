@@ -18,7 +18,7 @@ Centralizar o conhecimento teórico, comercial e técnico sobre CRM em uma base 
 ## 🗺️ Trilha de Conhecimento (Roadmap)
 
 ### Módulo 1: Teoria e Fundamentos
-* [ ] **[1.1 Filosofia Customer-Centric e Tripé do CRM](01-teoria-fundamentos/1.1 Filosofia Customer-Centric e Tripé do CRM/1.1 Filosofia Customer-Centric e Tripé do CRM.md)**  
+* [ ] **[1.1 Filosofia Customer-Centric e Tripé do CRM](01-teoria-fundamentos/1.1%20Filosofia%20Customer-Centric%20e%20Trip%C3%A9%20do%20CRM/1.1%20Filosofia%20Customer-Centric%20e%20Trip%C3%A9%20do%20CRM.md)**
   *Compreender o CRM como estratégia de negócios focada no cliente baseada em Pessoas, Processos e Tecnologia.*
 * [ ] **[1.2 Tipologias Funcionais (Operacional, Analítico, Colaborativo, Estratégico)](./01-teoria-fundamentos/1-2-tipologias-funcionais.md)**  
   *Diferenciar a automação de vendas (front-office), mineração de dados (BI), integração de áreas e orientação corporativa.*

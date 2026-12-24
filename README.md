@@ -4,6 +4,9 @@ CRM  2 segundo Cerébro
 
 Repositório dedicado à documentação estruturada de estudos, frameworks, governança, métricas e arquitetura técnica de **Customer Relationship Management (CRM)** — da estratégia à operação avançada com Inteligência Artificial.
 
+Resposta do Desafio
+O tema e o objetivo, na frase que você escreveu no começo
+
 ---
 
 ## 🎯 Objetivo do Repositório

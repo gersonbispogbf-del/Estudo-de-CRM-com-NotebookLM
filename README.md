@@ -21,9 +21,8 @@ Você  é um especialista em CRM (Customer Relationship Management) , gere um pl
 - Foram criados os arquivos no NotebookLM listados Abaixos:
 [IA_e_empatia_humana_no_Marketing_5](01-teoria-fundamentos/IA_e_empatia_humana_no_Marketing_5.mp3) \
  [Infográfico_sobre_Marketing_5.0](01-teoria-fundamentos/Infográfico_sobre_Marketing_5.0.png) \
-[Marketing_5.0_e_CRM_Inteligente](01-teoria-fundamentos/Marketing_5.0_e_CRM_Inteligente.pdf)
-
-
+[Marketing_5.0_e_CRM_Inteligente](01-teoria-fundamentos/Marketing_5.0_e_CRM_Inteligente.pdf) \
+[Marketing_5.0_e_a_Humanização_do_CRM](01-teoria-fundamentos/Marketing_5.0_e_a_Humanização_do_CRM.pdf)
 
 ## Ideias para Evoluir
 Adicionar fontes em outra língua e ver como as respostas mudam; \

@@ -33,11 +33,10 @@ Foi acrescentada a fonte em inglês da  HubSpot Academy, que trouxe  estratégia
 
 - Ouvir o resumo em áudio como um podcast para revisar o tema fora da tela; \
 Criado um resumo com o impacto da IA nas atividades de CRM \
+[IA_e_empatia_humana_no_Marketing_5](01-teoria-fundamentos/IA_e_empatia_humana_no_Marketing_5.mp3) 
 
-IA_e_empatia_humana_no_Marketing_5.m4a
-
-- Usar o notebook como roteirista de vídeos sobre o tema;
-Apresentação do  Marketing 5.0 e a Humanização do CRM
+- Usar o notebook como roteirista de vídeos sobre o tema;  \
+ [NotebookLM Mind Map](01-teoria-fundamentos/NotebookLM_Mind_Map.png) 
 
 - Montar um segundo cérebro para a sua área de trabalho, \
   1 Cria plano de estudo para desenvolver CRM  \

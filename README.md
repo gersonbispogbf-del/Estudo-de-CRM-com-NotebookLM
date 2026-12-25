@@ -5,15 +5,16 @@ CRM  2 segundo Cerébro
 Repositório dedicado à documentação estruturada de estudos, frameworks, governança, métricas e arquitetura técnica de **Customer Relationship Management (CRM)** — da estratégia à operação avançada com Inteligência Artificial.
 
 ## Resposta do Desafio
-O tema e o objetivo, na frase que você escreveu no começo\
-Criar um segundo cérebro sobre Customer Relationship Management CRM\
+O tema e o objetivo, na frase que você escreveu no começo  \
+Criar um segundo cérebro sobre Customer Relationship Management CRM  \
 
 - As fontes que entraram, e por que você confia nelas; \
 As fontes selecionadas estão registrada, com as suas respectivas justificativas no arquivo\
   (04_Lista-de-fontes-e-criterios)
   
-- As perguntas que você fez, o que ele respondeu e de quais fontes
-As principais perguntas estão no arquivo Principais conversas com NoteBookLM 
+- As perguntas que você fez, o que ele respondeu e de quais fontes. \
+As principais perguntas estão no arquivo \
+Principais conversas com NoteBookLM 
 
 
 - A diretriz de comportamento que você deu ao notebook;\

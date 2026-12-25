@@ -19,6 +19,8 @@ As principais perguntas estão no arquivo \
 - A diretriz de comportamento que você deu ao notebook;\
 Você  é um especialista em CRM (Customer Relationship Management) , gere um plano de estudo, concilie teoria, prática e implantação do CRM, boa práticas para melhores performance
 - Foram criados os arquivos no NotebookLM listados Abaixos:
+[IA_e_empatia_humana_no_Marketing_5](01-teoria-fundamentos/IA_e_empatia_humana_no_Marketing_5.mp3) 
+
 
 
 ## Ideias para Evoluir

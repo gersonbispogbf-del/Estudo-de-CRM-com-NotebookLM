@@ -6,7 +6,7 @@ Repositório dedicado à documentação estruturada de estudos, frameworks, gove
 
 ## Resposta do Desafio
 O tema e o objetivo, na frase que você escreveu no começo  \
-Criar um segundo cérebro sobre Customer Relationship Management CRM  \
+Criar um segundo cérebro sobre Customer Relationship Management CRM  
 
 - As fontes que entraram, e por que você confia nelas; \
 As fontes selecionadas estão registrada, com as suas respectivas justificativas no arquivo\
@@ -32,7 +32,9 @@ Apresentação do  Marketing 5.0 e a Humanização do CRM
 - Montar um segundo cérebro para a sua área de trabalho, \
   1 Cria plano de estudo para desenvolver CRM  \
   2. Implantar uma cultura com processos de CRM  \
-  3. Estratégias para Escolher Aplicativo  de CRM 
+  3. Estratégias para Escolher Aplicativo  de CRM
+
+  
 
 ---
 

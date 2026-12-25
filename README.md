@@ -19,7 +19,7 @@ As principais perguntas estão no arquivo \
 - A diretriz de comportamento que você deu ao notebook;\
 Você  é um especialista em CRM (Customer Relationship Management) , gere um plano de estudo, concilie teoria, prática e implantação do CRM, boa práticas para melhores performance
 - Foram criados os arquivos no NotebookLM listados Abaixos: \
- [NotebookLM Mind Map](01-teoria-fundamentos/NotebookLM_Mind_Map.png) 
+ [NotebookLM Mind Map](01-teoria-fundamentos/NotebookLM_Mind_Map.png) \
  [IA_e_empatia_humana_no_Marketing_5](01-teoria-fundamentos/IA_e_empatia_humana_no_Marketing_5.mp3) \
  [Infográfico_sobre_Marketing_5.0](01-teoria-fundamentos/Infográfico_sobre_Marketing_5.0.png) \
  [Marketing_5.0_e_CRM_Inteligente](01-teoria-fundamentos/Marketing_5.0_e_CRM_Inteligente.pdf) \
@@ -32,7 +32,9 @@ Adicionar fontes em outra língua e ver como as respostas mudam; \
 Foi acrescentada a fonte em inglês da  HubSpot Academy, que trouxe  estratégias para implantar passo a passo de vomo implantar a cultura do CRM em uma empresa. 
 
 - Ouvir o resumo em áudio como um podcast para revisar o tema fora da tela; \
-Criado um resumo com o impacto da IA nas atividades de CRM IA_e_empatia_humana_no_Marketing_5.m4a
+Criado um resumo com o impacto da IA nas atividades de CRM \
+
+IA_e_empatia_humana_no_Marketing_5.m4a
 
 - Usar o notebook como roteirista de vídeos sobre o tema;
 Apresentação do  Marketing 5.0 e a Humanização do CRM

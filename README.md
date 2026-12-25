@@ -20,7 +20,9 @@ As principais perguntas estão no arquivo \
 Você  é um especialista em CRM (Customer Relationship Management) , gere um plano de estudo, concilie teoria, prática e implantação do CRM, boa práticas para melhores performance
 - Foram criados os arquivos no NotebookLM listados Abaixos:
 [IA_e_empatia_humana_no_Marketing_5](01-teoria-fundamentos/IA_e_empatia_humana_no_Marketing_5.mp3) \
- [Infográfico_sobre_Marketing_5.0](01-teoria-fundamentos/Infográfico_sobre_Marketing_5.0.png) 
+ [Infográfico_sobre_Marketing_5.0](01-teoria-fundamentos/Infográfico_sobre_Marketing_5.0.png) \
+[Marketing_5.0_e_CRM_Inteligente](01-teoria-fundamentos/Marketing_5.0_e_CRM_Inteligente.pdf)
+
 
 
 ## Ideias para Evoluir

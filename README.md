@@ -18,7 +18,7 @@ As principais perguntas estão no arquivo \
 
 - A diretriz de comportamento que você deu ao notebook;\
 Você  é um especialista em CRM (Customer Relationship Management) , gere um plano de estudo, concilie teoria, prática e implantação do CRM, boa práticas para melhores performance
-- Foram criados os arquivos no NotebookLM listados Abaixos:
+- Foram criados os arquivos no NotebookLM listados Abaixos: \
  [NotebookLM Mind Map](01-teoria-fundamentos/NotebookLM_Mind_Map.png) \
 
 [IA_e_empatia_humana_no_Marketing_5](01-teoria-fundamentos/IA_e_empatia_humana_no_Marketing_5.mp3) \
@@ -26,7 +26,7 @@ Você  é um especialista em CRM (Customer Relationship Management) , gere um pl
 [Marketing_5.0_e_CRM_Inteligente](01-teoria-fundamentos/Marketing_5.0_e_CRM_Inteligente.pdf) \
 [Marketing_5.0_e_a_Humanização_do_CRM](01-teoria-fundamentos/Marketing_5.0_e_a_Humanização_do_CRM.pdf) \
 [plano-estudo-crm-implementacao](01-teoria-fundamentos/plano-estudo-crm-implementacao.md) \
-[NotebookLM Mind Map](01-teoria-fundamentos/NotebookLM_Mind_Map.png) \
+
 
 ## Ideias para Evoluir
 Adicionar fontes em outra língua e ver como as respostas mudam; \

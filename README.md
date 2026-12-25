@@ -24,7 +24,7 @@ Você  é um especialista em CRM (Customer Relationship Management) , gere um pl
 [Marketing_5.0_e_CRM_Inteligente](01-teoria-fundamentos/Marketing_5.0_e_CRM_Inteligente.pdf) \
 [Marketing_5.0_e_a_Humanização_do_CRM](01-teoria-fundamentos/Marketing_5.0_e_a_Humanização_do_CRM.pdf) \
 []() \
-[NotebookLM Mind Map]() \
+[NotebookLM Mind Map](01-teoria-fundamentos/NotebookLM_Mind_Map.png) \
 
 ## Ideias para Evoluir
 Adicionar fontes em outra língua e ver como as respostas mudam; \

@@ -17,7 +17,10 @@ As principais perguntas estão no arquivo \
 [Principais conversas com NoteBookLM](01-teoria-fundamentos/00_Principais_conversas_com_NotebookLM.pdf)
 
 - A diretriz de comportamento que você deu ao notebook;\
-Você  é um especialista em CRM (Customer Relationship Management) , gere um plano de estudo, concilie teoria, prática e implantação do CRM, boa práticas para melhores performance 
+Você  é um especialista em CRM (Customer Relationship Management) , gere um plano de estudo, concilie teoria, prática e implantação do CRM, boa práticas para melhores performance
+- Foram criados os arquivos no NotebookLM listados Abaixos:
+
+
 ## Ideias para Evoluir
 Adicionar fontes em outra língua e ver como as respostas mudam; \
 Foi acrescentada a fonte em inglês da  HubSpot Academy, que trouxe  estratégias para implantar passo a passo de vomo implantar a cultura do CRM em uma empresa. 

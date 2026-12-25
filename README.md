@@ -14,7 +14,7 @@ As fontes selecionadas estão registrada, com as suas respectivas justificativas
   
 - As perguntas que você fez, o que ele respondeu e de quais fontes. \
 As principais perguntas estão no arquivo \
-[Principais conversas com NoteBookLM]()
+[Principais conversas com NoteBookLM](01-teoria-fundamentos/00_Principais_conversas_com_NotebookLM.pdf)
 
 - A diretriz de comportamento que você deu ao notebook;\
 Você  é um especialista em CRM (Customer Relationship Management) , gere um plano de estudo, concilie teoria, prática e implantação do CRM, boa práticas para melhores performance 

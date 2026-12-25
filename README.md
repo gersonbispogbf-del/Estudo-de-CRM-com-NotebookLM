@@ -10,7 +10,7 @@ Criar um segundo cérebro sobre Customer Relationship Management CRM
 
 - As fontes que entraram, e por que você confia nelas; \
 As fontes selecionadas estão registrada, com as suas respectivas justificativas no arquivo\
-  (04_Lista-de-fontes-e-criterios)
+ [04_Lista-de-fontes-e-criterios](caminho/do/arquivo.pdf) (04_Lista-de-fontes-e-criterios)
   
 - As perguntas que você fez, o que ele respondeu e de quais fontes. \
 As principais perguntas estão no arquivo \
